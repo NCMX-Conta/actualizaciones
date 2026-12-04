@@ -1,9 +1,9 @@
 {
-  "version": "1.13.2",
-  "fecha": "2026-11-25",
-  "notas": "Impuestos avisa si en el mes hay facturas, notas de crédito, nóminas o complementos de pago sin contabilizar, para no declarar con cifras incompletas.",
-  "url": "https://github.com/NCMX-Conta/actualizaciones/releases/download/v1.13.2/NeuralContaMX.exe",
-  "sha256": "eb9c387b44d140358e9199a3f346dcd77284ea5273f41812744bda85d346209c",
-  "tamano": 70646797,
-  "firma": "p3/CS+CjlKPArhG8lDHBbNSWAi6ZpGlXTkfVHUoFuokfDxo27mYkJK2nuPUcsp5SQsjgr7d/MkxqcwagNon3AA=="
+  "version": "1.13.3",
+  "fecha": "2026-12-04",
+  "notas": "Nueva sección Revisión fiscal: revisa los CFDI de cada empresa y sugiere qué corregir (facturas S01, pagos en efectivo, régimen equivocado, complementos faltantes, retenciones RESICO y más). IVA con actos exentos: se acredita solo la proporción de actos gravados (art. 5 fr. V LIVA).",
+  "url": "https://github.com/NCMX-Conta/actualizaciones/releases/download/v1.13.3/NeuralContaMX.exe",
+  "sha256": "d3fc6fb85dcaac42816039d3f5592936ac8f6c6529b0eab75451d4ac5edb253c",
+  "tamano": 70666892,
+  "firma": "J/tYfbnUl30toApMln8O4PgBPQehV9jTzv+STYvbTW3FcQ+79F9JcyxpZXc2YRdFcIhmFWHjMR8nO6hrF8NNBw=="
 }

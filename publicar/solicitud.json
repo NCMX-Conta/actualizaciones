@@ -1,7 +1,0 @@
-{
-  "version": "1.13.3",
-  "notas": "Nueva sección Revisión fiscal: revisa los CFDI de cada empresa y sugiere qué corregir (facturas S01, pagos en efectivo, régimen equivocado, complementos faltantes, retenciones RESICO y más). IVA con actos exentos: se acredita solo la proporción de actos gravados (art. 5 fr. V LIVA).",
-  "sha256": "d3fc6fb85dcaac42816039d3f5592936ac8f6c6529b0eab75451d4ac5edb253c",
-  "tamano": 70666892,
-  "firma": "J/tYfbnUl30toApMln8O4PgBPQehV9jTzv+STYvbTW3FcQ+79F9JcyxpZXc2YRdFcIhmFWHjMR8nO6hrF8NNBw=="
-}
