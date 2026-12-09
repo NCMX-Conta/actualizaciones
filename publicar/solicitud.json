@@ -1,7 +1,0 @@
-{
-  "version": "1.13.5",
-  "notas": "Como en la declaración: en Impuestos se pueden copiar los renglones de cada declaración del SAT (ingresos, nómina, gastos, inversiones, retenciones e IVA) y la app usa lo declarado en lugar de las facturas; ideal para clientes nuevos que solo traen sus declaraciones. La Revisión fiscal avisa dónde lo declarado no cuadra con las facturas. La declaración anual ahora incluye lo capturado de las declaraciones mensuales.",
-  "sha256": "895e70e40b27ea9048bca7a2fc3da29659b69b3d1f4060a1537406ff8b7e805c",
-  "tamano": 70679946,
-  "firma": "VJq5fPfMe7HJ8ZqEdYoyiT+h8wIXyDthA8hyE4nEvjNjcSTRXot9/sqn7LdUcVDrOi5bdIAwkpksbuTYPXFNAw=="
-}

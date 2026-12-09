@@ -1,9 +1,9 @@
 {
-  "version": "1.13.4",
+  "version": "1.13.5",
   "fecha": "2026-12-09",
-  "notas": "Ajustes de la declaración: en Impuestos, debajo de Pagos del ejercicio, se pueden capturar por mes los importes que la declaración sumó o restó y que no salen de facturas (gasolina en efectivo, gastos agregados a mano, anticipos). Entran al ISR acumulado y al IVA acreditable del mes.",
-  "url": "https://github.com/NCMX-Conta/actualizaciones/releases/download/v1.13.4/NeuralContaMX.exe",
-  "sha256": "b49faf8df91644cb004a592a9714a6830fc44eff4c5631a67e21aa5a280b920b",
-  "tamano": 70670830,
-  "firma": "jjV1L+sSTKdhzhZyIE7gC2d0thDgLC5e29q4Mzcnpvh0MH5G0UVSh52ZRb1Tjl5vyMY70ajmbt8CgRavJTbBCw=="
+  "notas": "Como en la declaración: en Impuestos se pueden copiar los renglones de cada declaración del SAT (ingresos, nómina, gastos, inversiones, retenciones e IVA) y la app usa lo declarado en lugar de las facturas; ideal para clientes nuevos que solo traen sus declaraciones. La Revisión fiscal avisa dónde lo declarado no cuadra con las facturas. La declaración anual ahora incluye lo capturado de las declaraciones mensuales.",
+  "url": "https://github.com/NCMX-Conta/actualizaciones/releases/download/v1.13.5/NeuralContaMX.exe",
+  "sha256": "895e70e40b27ea9048bca7a2fc3da29659b69b3d1f4060a1537406ff8b7e805c",
+  "tamano": 70679946,
+  "firma": "VJq5fPfMe7HJ8ZqEdYoyiT+h8wIXyDthA8hyE4nEvjNjcSTRXot9/sqn7LdUcVDrOi5bdIAwkpksbuTYPXFNAw=="
 }
